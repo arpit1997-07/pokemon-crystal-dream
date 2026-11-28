@@ -1,0 +1,1 @@
+"""Pokémon Crystal — Mt. Silver Dream Edition ROM generator package."""

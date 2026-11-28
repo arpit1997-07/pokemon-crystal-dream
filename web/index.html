@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+    <title>Pokémon Crystal — Mt. Silver Dream Edition</title>
+    <link rel="stylesheet" href="/style.css" />
+</head>
+
+<body>
+    <canvas id="screen" width="160" height="144"></canvas>
+
+    <div id="start-overlay" role="dialog" aria-label="Start Emulator">
+        <div class="overlay-card">
+            <div class="overlay-title">POKÉMON CRYSTAL</div>
+            <div class="overlay-subtitle">MT. SILVER DREAM EDITION</div>
+            <div class="overlay-prompt">PRESS A OR ARROW KEY TO START</div>
+            <div class="overlay-controls">
+                <span>ARROWS: Move</span>
+                <span>A: Confirm</span>
+                <span>S: Cancel</span>
+                <span>ENTER: Start</span>
+                <span>R: New Dream</span>
+            </div>
+        </div>
+    </div>
+
+    <div id="reroll-toast" class="hidden" aria-live="polite">WEAVING NEW DREAM...</div>
+
+    <script src="/vendor/binjgb.js"></script>
+    <script src="/app.js"></script>
+</body>
+
+</html>
